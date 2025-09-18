@@ -1,0 +1,8 @@
+name: BillPapatPlugin
+main: com.billpapat.BillPapatPlugin
+version: 0.1.0
+api-version: "1.21"
+author: BillPapat
+description: A tiny plugin surprise for Bill.
+
+
